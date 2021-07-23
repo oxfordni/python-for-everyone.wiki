@@ -11,4 +11,4 @@
     - "What is the smaller value in this list?" (not using loops)
       1. sort
       1. get first value
-    - "Is the largest number in the list larger than 100?"
+    - "Is the largest number in the list greater than 100?"
