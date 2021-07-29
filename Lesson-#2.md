@@ -5,9 +5,12 @@
 1. Lists, tuples, dictionaries
 2. `range()` function
 3. `sort()` function
-4. Control flows
-5. `if-elif-else`
-6. Example exercises:
+4. `len()` function
+5. Comments
+6. Control flows
+    - `if-elif-else`
+7. Code blocks
+8. Example exercises:
     - "What is the smaller value in this list?" (not using loops)
       1. sort
       1. get first value
